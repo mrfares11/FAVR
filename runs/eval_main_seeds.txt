@@ -1,0 +1,331 @@
+# TASK TAG SEED SIZE [overrides]  (output data/main_seeds/TAG_sSEED_det.json, or TAG_sSEED_magSIZE_det.json when SIZE is not -)
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 301 -
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 301 - env.flag_override=zero
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 301 - env.flag_source=oracle
+Isaac-PR-RnnSound-v0 open_rnn_free 301 - env.flag_override=zero
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 302 -
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 302 - env.flag_override=zero
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 302 - env.flag_source=oracle
+Isaac-PR-RnnSound-v0 open_rnn_free 302 - env.flag_override=zero
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 303 -
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 303 - env.flag_override=zero
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 303 - env.flag_source=oracle
+Isaac-PR-RnnSound-v0 open_rnn_free 303 - env.flag_override=zero
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 304 -
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 304 - env.flag_override=zero
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 304 - env.flag_source=oracle
+Isaac-PR-RnnSound-v0 open_rnn_free 304 - env.flag_override=zero
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 305 -
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 305 - env.flag_override=zero
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 305 - env.flag_source=oracle
+Isaac-PR-RnnSound-v0 open_rnn_free 305 - env.flag_override=zero
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 306 -
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 306 - env.flag_override=zero
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 306 - env.flag_source=oracle
+Isaac-PR-RnnSound-v0 open_rnn_free 306 - env.flag_override=zero
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 307 -
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 307 - env.flag_override=zero
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 307 - env.flag_source=oracle
+Isaac-PR-RnnSound-v0 open_rnn_free 307 - env.flag_override=zero
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 308 -
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 308 - env.flag_override=zero
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 308 - env.flag_source=oracle
+Isaac-PR-RnnSound-v0 open_rnn_free 308 - env.flag_override=zero
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 309 -
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 309 - env.flag_override=zero
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 309 - env.flag_source=oracle
+Isaac-PR-RnnSound-v0 open_rnn_free 309 - env.flag_override=zero
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 310 -
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 310 - env.flag_override=zero
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 310 - env.flag_source=oracle
+Isaac-PR-RnnSound-v0 open_rnn_free 310 - env.flag_override=zero
+Isaac-PR-RnnSound-v0 rnn_sound 301 -
+Isaac-PR-RnnNoisy-v0 rnn_noisy 301 -
+Isaac-PR-RnnSound-v0 rnn_sound 302 -
+Isaac-PR-RnnNoisy-v0 rnn_noisy 302 -
+Isaac-PR-RnnSound-v0 rnn_sound 303 -
+Isaac-PR-RnnNoisy-v0 rnn_noisy 303 -
+Isaac-PR-RnnSound-v0 rnn_sound 304 -
+Isaac-PR-RnnNoisy-v0 rnn_noisy 304 -
+Isaac-PR-RnnSound-v0 rnn_sound 305 -
+Isaac-PR-RnnNoisy-v0 rnn_noisy 305 -
+Isaac-PR-RnnSound-v0 rnn_sound 306 -
+Isaac-PR-RnnNoisy-v0 rnn_noisy 306 -
+Isaac-PR-RnnSound-v0 rnn_sound 307 -
+Isaac-PR-RnnNoisy-v0 rnn_noisy 307 -
+Isaac-PR-RnnSound-v0 rnn_sound 308 -
+Isaac-PR-RnnNoisy-v0 rnn_noisy 308 -
+Isaac-PR-RnnSound-v0 rnn_sound 309 -
+Isaac-PR-RnnNoisy-v0 rnn_noisy 309 -
+Isaac-PR-RnnSound-v0 rnn_sound 310 -
+Isaac-PR-RnnNoisy-v0 rnn_noisy 310 -
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_det 301 -
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_free 301 - env.flag_override=zero
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_oracle 301 - env.flag_source=oracle
+Isaac-PR-CL2-Absorbed-Rnn-v0 absorbed_free 301 - env.flag_override=zero
+Isaac-PR-CL2-Absorbed-Rnn-v0 absorbed_oracle 301 - env.flag_source=oracle
+Isaac-PR-CL2-Drift-Rnn-v0 drift_free 301 - env.flag_override=zero
+Isaac-PR-CL2-Drift-Rnn-v0 drift_oracle 301 - env.flag_source=oracle
+Isaac-PR-CL2-DriftVelEst-Rnn-v0 driftvel_free 301 - env.flag_override=zero
+Isaac-PR-CL2-DriftVelEst-Rnn-v0 driftvel_oracle 301 - env.flag_source=oracle
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_det 302 -
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_free 302 - env.flag_override=zero
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_oracle 302 - env.flag_source=oracle
+Isaac-PR-CL2-Absorbed-Rnn-v0 absorbed_free 302 - env.flag_override=zero
+Isaac-PR-CL2-Absorbed-Rnn-v0 absorbed_oracle 302 - env.flag_source=oracle
+Isaac-PR-CL2-Drift-Rnn-v0 drift_free 302 - env.flag_override=zero
+Isaac-PR-CL2-Drift-Rnn-v0 drift_oracle 302 - env.flag_source=oracle
+Isaac-PR-CL2-DriftVelEst-Rnn-v0 driftvel_free 302 - env.flag_override=zero
+Isaac-PR-CL2-DriftVelEst-Rnn-v0 driftvel_oracle 302 - env.flag_source=oracle
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_det 303 -
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_free 303 - env.flag_override=zero
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_oracle 303 - env.flag_source=oracle
+Isaac-PR-CL2-Absorbed-Rnn-v0 absorbed_free 303 - env.flag_override=zero
+Isaac-PR-CL2-Absorbed-Rnn-v0 absorbed_oracle 303 - env.flag_source=oracle
+Isaac-PR-CL2-Drift-Rnn-v0 drift_free 303 - env.flag_override=zero
+Isaac-PR-CL2-Drift-Rnn-v0 drift_oracle 303 - env.flag_source=oracle
+Isaac-PR-CL2-DriftVelEst-Rnn-v0 driftvel_free 303 - env.flag_override=zero
+Isaac-PR-CL2-DriftVelEst-Rnn-v0 driftvel_oracle 303 - env.flag_source=oracle
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_det 304 -
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_free 304 - env.flag_override=zero
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_oracle 304 - env.flag_source=oracle
+Isaac-PR-CL2-Absorbed-Rnn-v0 absorbed_free 304 - env.flag_override=zero
+Isaac-PR-CL2-Absorbed-Rnn-v0 absorbed_oracle 304 - env.flag_source=oracle
+Isaac-PR-CL2-Drift-Rnn-v0 drift_free 304 - env.flag_override=zero
+Isaac-PR-CL2-Drift-Rnn-v0 drift_oracle 304 - env.flag_source=oracle
+Isaac-PR-CL2-DriftVelEst-Rnn-v0 driftvel_free 304 - env.flag_override=zero
+Isaac-PR-CL2-DriftVelEst-Rnn-v0 driftvel_oracle 304 - env.flag_source=oracle
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_det 305 -
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_free 305 - env.flag_override=zero
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_oracle 305 - env.flag_source=oracle
+Isaac-PR-CL2-Absorbed-Rnn-v0 absorbed_free 305 - env.flag_override=zero
+Isaac-PR-CL2-Absorbed-Rnn-v0 absorbed_oracle 305 - env.flag_source=oracle
+Isaac-PR-CL2-Drift-Rnn-v0 drift_free 305 - env.flag_override=zero
+Isaac-PR-CL2-Drift-Rnn-v0 drift_oracle 305 - env.flag_source=oracle
+Isaac-PR-CL2-DriftVelEst-Rnn-v0 driftvel_free 305 - env.flag_override=zero
+Isaac-PR-CL2-DriftVelEst-Rnn-v0 driftvel_oracle 305 - env.flag_source=oracle
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_det 306 -
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_free 306 - env.flag_override=zero
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_oracle 306 - env.flag_source=oracle
+Isaac-PR-CL2-Absorbed-Rnn-v0 absorbed_free 306 - env.flag_override=zero
+Isaac-PR-CL2-Absorbed-Rnn-v0 absorbed_oracle 306 - env.flag_source=oracle
+Isaac-PR-CL2-Drift-Rnn-v0 drift_free 306 - env.flag_override=zero
+Isaac-PR-CL2-Drift-Rnn-v0 drift_oracle 306 - env.flag_source=oracle
+Isaac-PR-CL2-DriftVelEst-Rnn-v0 driftvel_free 306 - env.flag_override=zero
+Isaac-PR-CL2-DriftVelEst-Rnn-v0 driftvel_oracle 306 - env.flag_source=oracle
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_det 307 -
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_free 307 - env.flag_override=zero
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_oracle 307 - env.flag_source=oracle
+Isaac-PR-CL2-Absorbed-Rnn-v0 absorbed_free 307 - env.flag_override=zero
+Isaac-PR-CL2-Absorbed-Rnn-v0 absorbed_oracle 307 - env.flag_source=oracle
+Isaac-PR-CL2-Drift-Rnn-v0 drift_free 307 - env.flag_override=zero
+Isaac-PR-CL2-Drift-Rnn-v0 drift_oracle 307 - env.flag_source=oracle
+Isaac-PR-CL2-DriftVelEst-Rnn-v0 driftvel_free 307 - env.flag_override=zero
+Isaac-PR-CL2-DriftVelEst-Rnn-v0 driftvel_oracle 307 - env.flag_source=oracle
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_det 308 -
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_free 308 - env.flag_override=zero
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_oracle 308 - env.flag_source=oracle
+Isaac-PR-CL2-Absorbed-Rnn-v0 absorbed_free 308 - env.flag_override=zero
+Isaac-PR-CL2-Absorbed-Rnn-v0 absorbed_oracle 308 - env.flag_source=oracle
+Isaac-PR-CL2-Drift-Rnn-v0 drift_free 308 - env.flag_override=zero
+Isaac-PR-CL2-Drift-Rnn-v0 drift_oracle 308 - env.flag_source=oracle
+Isaac-PR-CL2-DriftVelEst-Rnn-v0 driftvel_free 308 - env.flag_override=zero
+Isaac-PR-CL2-DriftVelEst-Rnn-v0 driftvel_oracle 308 - env.flag_source=oracle
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_det 309 -
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_free 309 - env.flag_override=zero
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_oracle 309 - env.flag_source=oracle
+Isaac-PR-CL2-Absorbed-Rnn-v0 absorbed_free 309 - env.flag_override=zero
+Isaac-PR-CL2-Absorbed-Rnn-v0 absorbed_oracle 309 - env.flag_source=oracle
+Isaac-PR-CL2-Drift-Rnn-v0 drift_free 309 - env.flag_override=zero
+Isaac-PR-CL2-Drift-Rnn-v0 drift_oracle 309 - env.flag_source=oracle
+Isaac-PR-CL2-DriftVelEst-Rnn-v0 driftvel_free 309 - env.flag_override=zero
+Isaac-PR-CL2-DriftVelEst-Rnn-v0 driftvel_oracle 309 - env.flag_source=oracle
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_det 310 -
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_free 310 - env.flag_override=zero
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_oracle 310 - env.flag_source=oracle
+Isaac-PR-CL2-Absorbed-Rnn-v0 absorbed_free 310 - env.flag_override=zero
+Isaac-PR-CL2-Absorbed-Rnn-v0 absorbed_oracle 310 - env.flag_source=oracle
+Isaac-PR-CL2-Drift-Rnn-v0 drift_free 310 - env.flag_override=zero
+Isaac-PR-CL2-Drift-Rnn-v0 drift_oracle 310 - env.flag_source=oracle
+Isaac-PR-CL2-DriftVelEst-Rnn-v0 driftvel_free 310 - env.flag_override=zero
+Isaac-PR-CL2-DriftVelEst-Rnn-v0 driftvel_oracle 310 - env.flag_source=oracle
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 301 0.5 env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 301 1.0 env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 301 1.5 env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 301 3.0 env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 301 4.0 env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 301 6.0 env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 301 0.5 env.flag_override=zero env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 301 1.0 env.flag_override=zero env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 301 1.5 env.flag_override=zero env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 301 3.0 env.flag_override=zero env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 301 4.0 env.flag_override=zero env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 301 6.0 env.flag_override=zero env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 301 0.5 env.flag_source=oracle env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 301 1.0 env.flag_source=oracle env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 301 1.5 env.flag_source=oracle env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 301 3.0 env.flag_source=oracle env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 301 4.0 env.flag_source=oracle env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 301 6.0 env.flag_source=oracle env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 302 0.5 env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 302 1.0 env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 302 1.5 env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 302 3.0 env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 302 4.0 env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 302 6.0 env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 302 0.5 env.flag_override=zero env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 302 1.0 env.flag_override=zero env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 302 1.5 env.flag_override=zero env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 302 3.0 env.flag_override=zero env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 302 4.0 env.flag_override=zero env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 302 6.0 env.flag_override=zero env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 302 0.5 env.flag_source=oracle env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 302 1.0 env.flag_source=oracle env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 302 1.5 env.flag_source=oracle env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 302 3.0 env.flag_source=oracle env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 302 4.0 env.flag_source=oracle env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 302 6.0 env.flag_source=oracle env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 303 0.5 env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 303 1.0 env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 303 1.5 env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 303 3.0 env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 303 4.0 env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 303 6.0 env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 303 0.5 env.flag_override=zero env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 303 1.0 env.flag_override=zero env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 303 1.5 env.flag_override=zero env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 303 3.0 env.flag_override=zero env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 303 4.0 env.flag_override=zero env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 303 6.0 env.flag_override=zero env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 303 0.5 env.flag_source=oracle env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 303 1.0 env.flag_source=oracle env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 303 1.5 env.flag_source=oracle env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 303 3.0 env.flag_source=oracle env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 303 4.0 env.flag_source=oracle env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 303 6.0 env.flag_source=oracle env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 304 0.5 env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 304 1.0 env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 304 1.5 env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 304 3.0 env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 304 4.0 env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 304 6.0 env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 304 0.5 env.flag_override=zero env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 304 1.0 env.flag_override=zero env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 304 1.5 env.flag_override=zero env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 304 3.0 env.flag_override=zero env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 304 4.0 env.flag_override=zero env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 304 6.0 env.flag_override=zero env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 304 0.5 env.flag_source=oracle env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 304 1.0 env.flag_source=oracle env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 304 1.5 env.flag_source=oracle env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 304 3.0 env.flag_source=oracle env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 304 4.0 env.flag_source=oracle env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 304 6.0 env.flag_source=oracle env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 305 0.5 env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 305 1.0 env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 305 1.5 env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 305 3.0 env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 305 4.0 env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 305 6.0 env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 305 0.5 env.flag_override=zero env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 305 1.0 env.flag_override=zero env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 305 1.5 env.flag_override=zero env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 305 3.0 env.flag_override=zero env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 305 4.0 env.flag_override=zero env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 305 6.0 env.flag_override=zero env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 305 0.5 env.flag_source=oracle env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 305 1.0 env.flag_source=oracle env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 305 1.5 env.flag_source=oracle env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 305 3.0 env.flag_source=oracle env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 305 4.0 env.flag_source=oracle env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 305 6.0 env.flag_source=oracle env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 306 0.5 env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 306 1.0 env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 306 1.5 env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 306 3.0 env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 306 4.0 env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 306 6.0 env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 306 0.5 env.flag_override=zero env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 306 1.0 env.flag_override=zero env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 306 1.5 env.flag_override=zero env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 306 3.0 env.flag_override=zero env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 306 4.0 env.flag_override=zero env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 306 6.0 env.flag_override=zero env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 306 0.5 env.flag_source=oracle env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 306 1.0 env.flag_source=oracle env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 306 1.5 env.flag_source=oracle env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 306 3.0 env.flag_source=oracle env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 306 4.0 env.flag_source=oracle env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 306 6.0 env.flag_source=oracle env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 307 0.5 env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 307 1.0 env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 307 1.5 env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 307 3.0 env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 307 4.0 env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 307 6.0 env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 307 0.5 env.flag_override=zero env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 307 1.0 env.flag_override=zero env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 307 1.5 env.flag_override=zero env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 307 3.0 env.flag_override=zero env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 307 4.0 env.flag_override=zero env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 307 6.0 env.flag_override=zero env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 307 0.5 env.flag_source=oracle env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 307 1.0 env.flag_source=oracle env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 307 1.5 env.flag_source=oracle env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 307 3.0 env.flag_source=oracle env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 307 4.0 env.flag_source=oracle env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 307 6.0 env.flag_source=oracle env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 308 0.5 env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 308 1.0 env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 308 1.5 env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 308 3.0 env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 308 4.0 env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 308 6.0 env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 308 0.5 env.flag_override=zero env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 308 1.0 env.flag_override=zero env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 308 1.5 env.flag_override=zero env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 308 3.0 env.flag_override=zero env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 308 4.0 env.flag_override=zero env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 308 6.0 env.flag_override=zero env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 308 0.5 env.flag_source=oracle env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 308 1.0 env.flag_source=oracle env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 308 1.5 env.flag_source=oracle env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 308 3.0 env.flag_source=oracle env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 308 4.0 env.flag_source=oracle env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 308 6.0 env.flag_source=oracle env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 309 0.5 env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 309 1.0 env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 309 1.5 env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 309 3.0 env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 309 4.0 env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 309 6.0 env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 309 0.5 env.flag_override=zero env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 309 1.0 env.flag_override=zero env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 309 1.5 env.flag_override=zero env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 309 3.0 env.flag_override=zero env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 309 4.0 env.flag_override=zero env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 309 6.0 env.flag_override=zero env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 309 0.5 env.flag_source=oracle env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 309 1.0 env.flag_source=oracle env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 309 1.5 env.flag_source=oracle env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 309 3.0 env.flag_source=oracle env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 309 4.0 env.flag_source=oracle env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 309 6.0 env.flag_source=oracle env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 310 0.5 env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 310 1.0 env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 310 1.5 env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 310 3.0 env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 310 4.0 env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det 310 6.0 env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 310 0.5 env.flag_override=zero env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 310 1.0 env.flag_override=zero env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 310 1.5 env.flag_override=zero env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 310 3.0 env.flag_override=zero env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 310 4.0 env.flag_override=zero env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free 310 6.0 env.flag_override=zero env.spoof_mag=6.0 env.nbr_comp_mag=6.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 310 0.5 env.flag_source=oracle env.spoof_mag=0.5 env.nbr_comp_mag=0.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 310 1.0 env.flag_source=oracle env.spoof_mag=1.0 env.nbr_comp_mag=1.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 310 1.5 env.flag_source=oracle env.spoof_mag=1.5 env.nbr_comp_mag=1.5
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 310 3.0 env.flag_source=oracle env.spoof_mag=3.0 env.nbr_comp_mag=3.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 310 4.0 env.flag_source=oracle env.spoof_mag=4.0 env.nbr_comp_mag=4.0
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle 310 6.0 env.flag_source=oracle env.spoof_mag=6.0 env.nbr_comp_mag=6.0

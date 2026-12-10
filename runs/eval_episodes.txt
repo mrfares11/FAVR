@@ -1,0 +1,27 @@
+# TASK TAG OVERRIDES OUTPUT EVALUATOR [overrides]  (all seeds of one arm; output data/OUTPUT/TAG/)
+Isaac-PR-FlagsSound-v0 ff_sound none,zero,own1,nbr1,swap replication/static evaluate.py
+Isaac-PR-FlagsNoisy-v0 ff_noisy none,zero,own1,nbr1,swap replication/static evaluate.py
+Isaac-PR-FlagsDep-v0 ff_dep none,zero,own1,nbr1,swap replication/static evaluate.py
+Isaac-PR-FlagsSound-v0 ff_none zero replication/static evaluate.py
+Isaac-PR-RnnSound-v0 rnn_sound none,zero,own1,nbr1,swap replication/static evaluate.py
+Isaac-PR-RnnNoisy-v0 rnn_noisy none,zero,own1,nbr1,swap replication/static evaluate.py
+Isaac-PR-FlagsSound-v0 ff_sound none replication/stress_tails evaluate.py env.nbr_noise_model=t3 env.nbr_outage_start=0.005 env.nbr_outage_end=0.02
+Isaac-PR-FlagsSound-v0 ff_sound none replication/stress_het evaluate.py env.nbr_sigma_lo=0.05 env.nbr_sigma_hi=0.6
+Isaac-PR-FlagsSound-v0 ff_sound none replication/stress_delay evaluate.py env.flag_delay_max_s=2.0 env.flag_flicker=0.05
+Isaac-PR-FlagsDep-v0 ff_dep none replication/stress_tails evaluate.py env.nbr_noise_model=t3 env.nbr_outage_start=0.005 env.nbr_outage_end=0.02
+Isaac-PR-FlagsDep-v0 ff_dep none replication/stress_het evaluate.py env.nbr_sigma_lo=0.05 env.nbr_sigma_hi=0.6
+Isaac-PR-FlagsDep-v0 ff_dep none replication/stress_delay evaluate.py env.flag_delay_max_s=2.0 env.flag_flicker=0.05
+Isaac-PR-RnnSound-v0 rnn_sound none replication/stress_tails evaluate.py env.nbr_noise_model=t3 env.nbr_outage_start=0.005 env.nbr_outage_end=0.02
+Isaac-PR-RnnSound-v0 rnn_sound none replication/stress_het evaluate.py env.nbr_sigma_lo=0.05 env.nbr_sigma_hi=0.6
+Isaac-PR-RnnSound-v0 rnn_sound none replication/stress_delay evaluate.py env.flag_delay_max_s=2.0 env.flag_flicker=0.05
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_det none main_seeds_rescored evaluate_trace.py
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_free zero main_seeds_rescored evaluate_trace.py
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_oracle none main_seeds_rescored evaluate_trace.py env.flag_source=oracle
+Isaac-PR-CL-RnnDet-v0 cl_rnn_det none main_seeds_rescored evaluate_trace.py
+Isaac-PR-CL-RnnDet-v0 cl_rnn_free zero main_seeds_rescored evaluate_trace.py
+Isaac-PR-CL-RnnDet-v0 cl_rnn_oracle none main_seeds_rescored evaluate_trace.py env.flag_source=oracle
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_free zero replication/filter evaluate_trace.py
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_det none replication/filter evaluate_trace.py
+Isaac-PR-CL2-VelEst-Rnn-v0 velest_oracle none replication/filter evaluate_trace.py env.flag_source=oracle
+Isaac-PR-CL2-Base-Rnn-v0 base_free zero replication/filter evaluate_trace.py
+Isaac-PR-CL2-Base-Rnn-v0 base_oracle none replication/filter evaluate_trace.py env.flag_source=oracle
